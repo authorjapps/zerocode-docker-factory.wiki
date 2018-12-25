@@ -1,12 +1,17 @@
-#### Docker compose file
+<pre> 
+After following this page you should be successfully able to bring up a dockerised Kafka broker and run some tests.
+                                                                         (Authors: Nirmal Chandra, Santhosh Pixlr)
+</pre> 
+
+### How to configure/create a Docker compose file?
 See [here](https://github.com/authorjapps/zerocode-docker-factory/blob/master/compose/kafka-single-node.yml) the docker-compose file
 
-#### How to bring down the container using the compose file ?
+### How to bring down the container using the compose file ?
 + > $ docker-compose -f kafka-single-node.yml down
 
 If the containers are up, the above command will bring them down and if they are not up, then it does no harm.
 
-#### How to bring up the container using the compose file ?
+### How to bring up the container using the compose file ?
 + Go to the `zerocode-docker-factory/compose` dir in a terminal window
 
 + Then run
@@ -18,7 +23,7 @@ If the containers are up, the above command will bring them down and if they are
 
 This brings up both Zookeeper and Kafka server(server and broker mean the same thing on this page)
 
-#### How to check the status of Kafka and Zookeeper?
+### How to check the status of Kafka and Zookeeper?
 ```
 $ docker ps
 CONTAINER ID        IMAGE                             COMMAND                  CREATED             STATUS              PORTS                          NAMES
@@ -28,10 +33,10 @@ $
 
 Note-
 See under the "NAMES" column(right hand ride) above, for `compose_kafka_1` as container name
-and the "PORT" column to see which port it is listening to for the external clients
+and the "PORTS" column to see which port the container is listening to for the external listners.
 ```
 
-#### How to verify the port has been exposed outside docker container ?
+### How to verify the port has been exposed outside docker container ?
 
 + To make sure Kafka broker is running and it has exposed the port `9092` to external client outside the docker,
   + > nc -vz localhost 9092
@@ -59,7 +64,7 @@ $
 ```
 
 
-#### How to verify that a message can be produced to and consumed from a topic?
+### How to verify that a message can be produced to and consumed from a topic?
 
 Get into the container
 ```
@@ -84,18 +89,14 @@ test-XYZ
 Press Ctrl+c to stop this process and come to the command prompt
 ```
 
-#### Now, how to run the Zerocode tests?
+### Now, how to run the Zerocode tests?
 In your `kafka_server.properties` upddate the broker host to `kafka.bootstrap.servers=localhost:9092`
 and run the `Producer` and `Consumer` tests.
 
-HelloWorld tests are here
-===
+### HelloWorld tests are here
 - See all tests root folder [GitHub link](https://github.com/authorjapps/hello-kafka-stream-testing/tree/master/src/test/resources/tests)
 - See GitHub repo [hello-kafka-stream-testing](https://github.com/authorjapps/hello-kafka-stream-testing)
 
 
-#### How to bring down the containers once you are done with your testing?
+### How to bring down the containers once you are done with your testing?
 Already explained in the above section, [see here](https://github.com/authorjapps/zerocode-docker-factory/wiki/Docker-container-for-a-single-node-Kafka-broker#how-to-bring-down-the-container-using-the-compose-file-)
-
-
-
