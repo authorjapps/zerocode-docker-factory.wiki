@@ -54,8 +54,41 @@ $
 ```
 
 
-#### How to verify that a message can be produced to and consume from a topic?
-docker exec -it compose_kafka_1 bash
+#### How to verify that a message can be produced to and consumed from a topic?
+
+Get into the container
+```
+$ docker exec -it compose_kafka_1 bash
+root@9b5001dc2931:/# 
+
+```
+
+For producing a message to a topic(named `test`)
+```
+root@9b5001dc2931:/# echo "test-XYZ" | kafka-console-producer --broker-list kafka:29092 --topic test
+>>root@9b5001dc2931:/# 
+Note-
+If you see no error means, it might been produced correctly
+```
+
+For consuming a message from a topic(named `test`)
+```
+root@9b5001dc2931:/# kafka-console-consumer --bootstrap-server kafka:29092 --topic test --from-beginning
+test-XYZ
+
+Press Ctrl+c to stop this process and come to the command prompt
+```
+
+#### Now, how to run the Zerocode tests?
+In your `kafka_server.properties` upddate the broker host to `kafka.bootstrap.servers=localhost:9092`
+and run the `Producer` and `Consumer` tests.
+
+HelloWorld tests are here
+===
+- See all tests root folder [GitHub link](https://github.com/authorjapps/hello-kafka-stream-testing/tree/master/src/test/resources/tests)
+- See GitHub repo [hello-kafka-stream-testing](https://github.com/authorjapps/hello-kafka-stream-testing)
+
+
 
 
 
