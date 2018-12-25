@@ -1,7 +1,7 @@
 <pre> 
 After following this page you should be successfully able to bring up a dockerised 
 Postgres DB server and run some tests.
-                                          (Authors: Nirmal Chandra)
+                                                         (Authors: Nirmal Chandra)
 </pre> 
 
 ### How to configure/create a Docker compose file?
