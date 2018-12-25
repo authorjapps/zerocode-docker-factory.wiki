@@ -1,7 +1,12 @@
 #### Docker compose file
 See [here](https://github.com/authorjapps/zerocode-docker-factory/blob/master/compose/kafka-single-node.yml) the docker-compose file
 
-#### How to run the compose file
+#### How to bring down the container using the compose file ?
++ > $ docker-compose -f kafka-single-node.yml down
+
+If the containers are up, the above command will bring them down and if they are not up, then it does no harm.
+
+#### How to bring up the container using the compose file ?
 + Go to the `zerocode-docker-factory/compose` dir in a terminal window
 
 + Then run
@@ -89,7 +94,8 @@ HelloWorld tests are here
 - See GitHub repo [hello-kafka-stream-testing](https://github.com/authorjapps/hello-kafka-stream-testing)
 
 
-
+#### How to bring down the containers once you are done with your testing?
+Already explained in the above section, [see here](https://github.com/authorjapps/zerocode-docker-factory/wiki/Docker-container-for-a-single-node-Kafka-broker/_edit#how-to-bring-down-the-container-using-the-compose-file-)
 
 
 
