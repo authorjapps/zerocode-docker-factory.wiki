@@ -13,6 +13,7 @@ See [here](https://github.com/authorjapps/zerocode-docker-factory/blob/master/co
 If the containers are up, the above command will bring them down and if they are not up, then it does no harm.
 
 ### How to bring up the container using the compose file ?
++ Clone [this repo](https://github.com/authorjapps/zerocode-docker-factory)
 + Go to the `zerocode-docker-factory/compose` dir in a terminal window
 
 + Then run
