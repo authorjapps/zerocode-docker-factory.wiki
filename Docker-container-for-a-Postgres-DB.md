@@ -162,4 +162,4 @@ and run the [DB tests from here](https://github.com/BeTheCodeWithYou/SpringBoot-
 - See GitHub repo for [Zerocode Integration Test - Examples](https://github.com/BeTheCodeWithYou/SpringBoot-ZeroCode-Integration)
 
 ### How to bring down the containers once you are done with your testing?
-Already explained in the above section, [see here]()
+Already explained in the above section, [see here](https://github.com/authorjapps/zerocode-docker-factory/wiki/Docker-container-for-a-Postgres-DB#how-to-bring-down-the-container-using-the-compose-file-)
