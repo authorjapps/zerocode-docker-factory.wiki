@@ -151,9 +151,9 @@ In your `test/resources/application_host.properties` upddate the host/port/db to
 ## ---------------------------
 ##  DB Host configs - Postgres
 ## ---------------------------
-db_host_url=jdbc:postgresql://172.16.123.1:31435/postgres
-db_username=replicaowner
-db_password=password
+db_host_url=jdbc:postgresql://localhost:35432/postgres
+db_username=postgres
+db_password=example
 ```
 and run the [DB tests from here](https://github.com/BeTheCodeWithYou/SpringBoot-ZeroCode-Integration/blob/master/src/test/java/integrationtests/TestDbOperations.java).
 
