@@ -1,6 +1,7 @@
 <pre> 
-After following this page you should be successfully able to bring up a dockerised Kafka broker and run some tests.
-                                                                         (Authors: Nirmal Chandra, Santhosh Pixlr)
+After following this page you should be successfully able to bring up a dockerised 
+Kafka broker and run some tests.
+                                          (Authors: Nirmal Chandra, Santhosh Pixlr)
 </pre> 
 
 ### How to configure/create a Docker compose file?
