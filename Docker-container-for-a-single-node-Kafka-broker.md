@@ -95,7 +95,7 @@ HelloWorld tests are here
 
 
 #### How to bring down the containers once you are done with your testing?
-Already explained in the above section, [see here](https://github.com/authorjapps/zerocode-docker-factory/wiki/Docker-container-for-a-single-node-Kafka-broker/_edit#how-to-bring-down-the-container-using-the-compose-file-)
+Already explained in the above section, [see here](https://github.com/authorjapps/zerocode-docker-factory/wiki/Docker-container-for-a-single-node-Kafka-broker#how-to-bring-down-the-container-using-the-compose-file-)
 
 
 
