@@ -1,7 +1,7 @@
 <pre> 
 After following this page you should be successfully able to bring up a dockerised 
 Kafka broker and run some tests.
-                                          (Authors: Nirmal Chandra, Santhosh Pixlr)
+                                         (Authors: Nirmal Chandra, Santhosh Kumar)
 </pre> 
 
 ### How to configure/create a Docker compose file?
@@ -102,3 +102,7 @@ and run the `Producer` and `Consumer` tests.
 
 ### How to bring down the containers once you are done with your testing?
 Already explained in the above section, [see here](https://github.com/authorjapps/zerocode-docker-factory/wiki/Docker-container-for-a-single-node-Kafka-broker#how-to-bring-down-the-container-using-the-compose-file-)
+
+_Authors Details:_ 
+- Nirmal Chandra, Github @nirmalchandra 
+- Santhosh Kumar, Github @santhoshTpixler
