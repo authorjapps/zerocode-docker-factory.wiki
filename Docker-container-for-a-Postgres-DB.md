@@ -68,6 +68,8 @@ $
 
 ### Now, how to connect to the server using terminal command/console?
 
+(Or go to [Do via UI Click-Click](https://github.com/authorjapps/zerocode-docker-factory/wiki/Docker-container-for-a-Postgres-DB#or) section to create object via the admin UI)
+
 ```
 root@94970ab3bcdc:/# su - postgres
 postgres@94970ab3bcdc:~$ whoami
