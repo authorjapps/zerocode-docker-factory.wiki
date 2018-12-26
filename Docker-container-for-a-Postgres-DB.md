@@ -147,6 +147,8 @@ creating DB objects (i.e. without using the command line options explained above
 + After logged in, Choose `postgres` from the list of DBs listed in the table
 <img width="707" alt="logged_in" src="https://user-images.githubusercontent.com/12598420/50427304-37775a80-089c-11e9-8883-84515f4f4034.png">
 
++ Then create the `employees` table and insert some rows(copy the SQL queries from the command section above)
+  + You can use various options in the admin panel including executing queries in an SQL window here.
 
 ### Now, how to run the Zerocode tests?
 + Clone the repo 
