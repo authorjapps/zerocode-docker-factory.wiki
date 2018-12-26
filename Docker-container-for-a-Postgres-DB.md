@@ -132,6 +132,16 @@ postgres=# select * from employees;
 (2 rows)
 ```
 
+#### How exit the container from Postgres shell?
+```
+postgres-# \q    <------ Comes out from PSQL
+postgres@94970ab3bcdc:~$ exit  <------ Comes out from 'postgres' user
+logout
+root@94970ab3bcdc:/# exit  <------- Comes out from docker container to local OS prompt
+exit
+$ 
+```
+
 Or
 ===
 
