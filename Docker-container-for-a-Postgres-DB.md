@@ -149,6 +149,7 @@ creating DB objects (i.e. without using the command line options explained above
 ### Now, how to run the Zerocode tests?
 + Clone the repo 
 https://github.com/BeTheCodeWithYou/SpringBoot-ZeroCode-Integration
++ Follow the [Sample DB Executor Wiki](https://github.com/authorjapps/zerocode/wiki/Sample-DB-SQL-Executor) on how to integrate in your project
 
 In your `test/resources/application_host.properties` upddate the host/port/db to below 
 ```
