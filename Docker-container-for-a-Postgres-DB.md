@@ -133,7 +133,11 @@ postgres=# select * from employees;
 Or
 ===
 
-### Or Now, how to connect to the server using Admin UI?
+### how to connect to the server using the Admin UI?
+> Note : This is only a optional step i.e. another way of 
+creating DB objects (i.e. without using the command line options explained above)
+
++ Go to http://localhost:8080 in a browser
 + Choose `Postgres SQL` from the dropdown
 + Enter user/password as `postgres/example` -> Click `Login` button
 <img width="497" alt="postgres_admin_ui" src="https://user-images.githubusercontent.com/12598420/50427289-d2bc0000-089b-11e9-8ef3-87f0e7db5f83.png">
