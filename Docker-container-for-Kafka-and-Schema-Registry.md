@@ -117,7 +117,7 @@ In your `kafka_server.properties` upddate the broker host to `kafka.bootstrap.se
 and run the `Producer` and `Consumer` tests.
 
 ### HelloWorld tests are here
-- See all tests root folder [GitHub link](https://github.com/authorjapps/hello-kafka-stream-testing/tree/master/src/test/resources/tests)
+- See all tests root folder [GitHub link](https://github.com/authorjapps/hello-kafka-stream-testing/tree/master/src/test/resources/kafka)
 - See GitHub repo [hello-kafka-stream-testing](https://github.com/authorjapps/hello-kafka-stream-testing)
 
 
