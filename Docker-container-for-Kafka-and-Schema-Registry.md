@@ -1,7 +1,8 @@
 <pre> 
-After following this page you should be successfully able to bring up a dockerised 
-Kafka broker and run some tests.
-                                         (Authors: Nirmal Chandra, Santhosh Kumar)
+After following this page you should be successfully able to bring up a dockerized 
+Kafka broker and run the tests.
+                                         (Reading 1st time: 5min, Next time: 2min)
+
 </pre> 
 
 _(Follow the instructions from here to bring up a_
