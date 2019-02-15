@@ -1,7 +1,7 @@
 <pre> 
 After following this page you should be successfully able to bring up a dockerized 
 Kafka broker and run some tests.
-                                                          (Authors:Santhosh Kumar)
+                                                          (Author:Santhosh Kumar)
 </pre> 
 
 ### How to configure/create a Docker compose file?
