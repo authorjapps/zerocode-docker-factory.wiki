@@ -5,6 +5,17 @@ Kafka broker and run the tests.
 
 </pre> 
 
+## Table Of Content
+* [How to configure/create a Docker compose file?](#how-to-configurecreate-a-docker-compose-file)
+* [How to bring down the container using the compose file ?](#how-to-bring-down-the-container-using-the-compose-file-)
+* [How to bring up the container using the compose file ?](#how-to-bring-up-the-container-using-the-compose-file-)
+* [How to check the status of Kafka and Zookeeper?](#how-to-check-the-status-of-kafka-and-zookeeper)
+* [How to verify the port has been exposed outside docker container ?](#how-to-verify-the-port-has-been-exposed-outside-docker-container-)
+* [How to verify that a message can be produced and consumed?](#how-to-verify-that-a-message-can-be-produced-to-and-consumed-from-a-topic)
+* [How to run the tests?](#now-how-to-run-the-zerocode-tests)
+* [HelloWorld tests](#helloworld-tests-are-here)
+* [How to bring down the containers once you are done with your testing?](#how-to-bring-down-the-containers-once-you-are-done-with-your-testing)
+
 _(Follow the instructions from here to bring up a_
 _[Single Node Kafka](https://github.com/authorjapps/zerocode-docker-factory/wiki/Docker-container-for-a-single-node-Kafka-broker))_.
 
