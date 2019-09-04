@@ -1,8 +1,23 @@
 <pre> 
-After following this page you should be successfully able to bring up a dockerised 
+After following the instructions from this page you should be able to successfully bring up a dockerized 
 Postgres DB server and run some tests.
-                                                         (Authors: Nirmal Chandra)
 </pre> 
+
+### Table Of Content
+* [How to configure/create a Docker compose file?](#how-to-configurecreate-a-docker-compose-file)
+* [How to bring down the container using the compose file ?](#how-to-bring-down-the-container-using-the-compose-file-)
+* [How to bring up the container using the compose file ?](#how-to-bring-up-the-container-using-the-compose-file-)
+* [How to check the status of PG DB and the Admin?](#how-to-check-the-status-of-pg-db-and-the-admin)
+* [How to verify the port has been exposed outside docker container ?](#how-to-verify-the-port-has-been-exposed-outside-docker-container-)
+* [Now, how to connect to the server using terminal command/console?](#now-how-to-connect-to-the-server-using-terminal-commandconsole)
+* [Then, how to connect to a database and create a table e.g. employess?](#then-how-to-connect-to-a-database-and-create-a-table-eg-employess)
+   * [How to insert some rows into the employee table?](#how-to-insert-some-rows-into-the-employee-table)
+   * [How exit the container from Postgres shell?](#how-exit-the-container-from-postgres-shell)
+* [how to connect to the server using the Admin UI?](#how-to-connect-to-the-server-using-the-admin-ui)
+* [Now, how to run the Zerocode tests?](#now-how-to-run-the-zerocode-tests)
+* [HelloWorld tests are here](#helloworld-tests-are-here)
+* [How to bring down the containers once you are done with your testing?](#how-to-bring-down-the-containers-once-you-are-done-with-your-testing)
+
 
 ### How to configure/create a Docker compose file?
 See [here](https://github.com/authorjapps/zerocode-docker-factory/blob/master/compose/pg_compose.yml) the docker-compose file
